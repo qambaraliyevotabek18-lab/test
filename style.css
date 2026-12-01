@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: antiquewhite;
+}
+
+.mac-checkbox{
+    width: 32px;
+    height: 15px;
+    background-color: red;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.circle{
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+    transition:  0.3s ;
+}
+
+
+input:checked + .mac-checkbox {
+    background-color: greenyellow;
+}
+
+
+input:checked + .mac-checkbox > .circle{
+ margin-left: 15px;
+}
